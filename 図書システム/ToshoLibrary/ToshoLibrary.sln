@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToshoLibrary", "ToshoLibrary\ToshoLibrary.csproj", "{FEC78C7B-ED59-4BD6-A566-283B88339B66}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FEC78C7B-ED59-4BD6-A566-283B88339B66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEC78C7B-ED59-4BD6-A566-283B88339B66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEC78C7B-ED59-4BD6-A566-283B88339B66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEC78C7B-ED59-4BD6-A566-283B88339B66}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0246CF67-A947-43E3-A224-7C3876CEA696}
+	EndGlobalSection
+EndGlobal
