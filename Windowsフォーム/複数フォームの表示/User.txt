@@ -1,0 +1,3 @@
+﻿kanri01,pass01
+kanri02,pass02
+kanri03,pass03

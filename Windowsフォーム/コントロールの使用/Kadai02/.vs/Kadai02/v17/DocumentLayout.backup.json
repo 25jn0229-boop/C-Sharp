@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\WinPro\\Lesson05\\Kadai02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D171CEA3-D8B5-4B64-8E55-46D7CD55252F}|Kadai02\\Kadai02.csproj|z:\\winpro\\lesson05\\kadai02\\kadai02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D171CEA3-D8B5-4B64-8E55-46D7CD55252F}|Kadai02\\Kadai02.csproj|solutionrelative:kadai02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D171CEA3-D8B5-4B64-8E55-46D7CD55252F}|Kadai02\\Kadai02.csproj|Z:\\WinPro\\Lesson05\\Kadai02\\kadai02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D171CEA3-D8B5-4B64-8E55-46D7CD55252F}|Kadai02\\Kadai02.csproj|solutionrelative:kadai02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "Z:\\WinPro\\Lesson05\\Kadai02\\Kadai02\\Form1.cs",
+              "RelativeDocumentMoniker": "Kadai02\\Form1.cs",
+              "ToolTip": "Z:\\WinPro\\Lesson05\\Kadai02\\Kadai02\\Form1.cs",
+              "RelativeToolTip": "Kadai02\\Form1.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAQwDoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:25:39.519Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u30C7\u30B6\u30A4\u30F3]",
+              "DocumentMoniker": "Z:\\WinPro\\Lesson05\\Kadai02\\Kadai02\\Form1.cs",
+              "RelativeDocumentMoniker": "Kadai02\\Form1.cs",
+              "ToolTip": "Z:\\WinPro\\Lesson05\\Kadai02\\Kadai02\\Form1.cs [\u30C7\u30B6\u30A4\u30F3]",
+              "RelativeToolTip": "Kadai02\\Form1.cs [\u30C7\u30B6\u30A4\u30F3]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:23:55.647Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
